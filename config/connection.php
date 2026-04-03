@@ -4,6 +4,7 @@ mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
     $user = "root";
     $password = "senha123";
     $db = "crud_php";
+
 try {
     $conn = mysqli_connect($host,$user,$password,$db);
 

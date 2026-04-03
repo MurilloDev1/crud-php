@@ -2,10 +2,12 @@
 level: begginer / 2026
 crud php project
 tranning -> git, php, mariaDB, Html/css/javascript -->
-
+<!-- 
 <?php
     require("config/connection.php");
-?>
+?> 
+-->
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -45,7 +47,7 @@ tranning -> git, php, mariaDB, Html/css/javascript -->
                                     <td>Murillo César Martinez Andrade</td>
                                     <td>teste@gmail.com</td>
                                     <td>09/08/2007</td>
-                                    <td>(15) 997489490</td>
+                                    <td>(15) 997449900</td>
                                     <td>
                                         <a href="" class="btn btn-secondary btn-sm">View</a>
                                         <a href="" class="btn btn-success btn-sm">Edit</a>
@@ -63,8 +65,6 @@ tranning -> git, php, mariaDB, Html/css/javascript -->
             </div>
         </div>
       </div>
-
-    <h1>Hello, world!</h1>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   </body>
 </html>
